@@ -7,14 +7,17 @@ $ sudo pip install virtualenv
 Create a Python virtual environment and activate it:
 
 $ virtualenv env-FIR
-$ source env-FIR/bin/activate           # Switch to virtualenv
+$ source env-FIR/bin/activate  （ # Switch to virtualenv）
+
 Fork the GitHub repo and clone it:
 
 $ git clone https://github.com/<yourhandlehere>/FIR.git
+
 cd into the FIR directory and install Python dependencies:
 
 $ cd FIR
-$ pip install -r requirements.txt       # Install dependencies
+$ pip install -r requirements.txt       （# Install dependencies）
+
 If you want to enable the Plugins, copy the fir/config/installed_apps.txt.sample file to fir/config/installed_apps.txt:
 
 $ cp fir/config/installed_apps.txt.sample fir/config/installed_apps.txt
